@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://pe12qquwmpp5"]
+
+[ext_resource type="Script" uid="uid://cuhwwtutg0ly4" path="res://scripts/game_over.gd" id="1_2jtsn"]
+[ext_resource type="Texture2D" uid="uid://bl5pbfhue87w2" path="res://assets/_Complete_static_BG_(288 x 208).png" id="1_irg28"]
+[ext_resource type="Texture2D" uid="uid://ba8b3fag2poi" path="res://assets/Background parts/_Complete_static_BG_(288 x 208).png" id="2_2jtsn"]
+[ext_resource type="Texture2D" uid="uid://2vr1hio4yk1w" path="res://assets/5 - Sky_color.png" id="3_8bugq"]
+[ext_resource type="Texture2D" uid="uid://csvmbjxy4qkqm" path="res://assets/GAME_OVER (72 x 8).png" id="4_wawo4"]
+[ext_resource type="FontFile" uid="uid://bgftcga5hrery" path="res://font/PixelifySans-VariableFont_wght.ttf" id="5_56v3a"]
+[ext_resource type="Texture2D" uid="uid://b7xrnn0o0p6ju" path="res://assets/tentar_nov.png" id="6_o57t2"]
+[ext_resource type="Texture2D" uid="uid://cmcu6i3yyobbb" path="res://assets/buttonMenu.png" id="7_uq3qu"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ds1vb"]
+font = ExtResource("5_56v3a")
+font_size = 37
+
+[sub_resource type="LabelSettings" id="LabelSettings_ia20i"]
+font = ExtResource("5_56v3a")
+font_size = 37
+
+[node name="Control" type="Control" unique_id=974283527]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2jtsn")
+
+[node name="CompleteStaticBg(288X208)" type="Sprite2D" parent="." unique_id=1215740948]
+texture_filter = 1
+position = Vector2(296, 457.5)
+scale = Vector2(2.0347223, 2.1394231)
+texture = ExtResource("1_irg28")
+
+[node name="CompleteStaticBg(288X208)2" type="Sprite2D" parent="." unique_id=155464254]
+texture_filter = 1
+position = Vector2(885, 458.99997)
+scale = Vector2(2.0902777, 2.1346154)
+texture = ExtResource("2_2jtsn")
+
+[node name="5SkyColor" type="Sprite2D" parent="." unique_id=1698981011]
+texture_filter = 1
+position = Vector2(584, 229.5)
+scale = Vector2(4.0208335, 2.2932694)
+texture = ExtResource("3_8bugq")
+
+[node name="GameOver(72X8)" type="Sprite2D" parent="." unique_id=2141694934]
+texture_filter = 1
+position = Vector2(573, 164.00002)
+scale = Vector2(6.3611107, 19)
+texture = ExtResource("4_wawo4")
+
+[node name="creditos" type="Label" parent="." unique_id=1519203790]
+texture_filter = 1
+layout_mode = 0
+offset_left = 587.0
+offset_top = 272.0
+offset_right = 1123.0
+offset_bottom = 465.0
+text = "Créditos:
+Assets 
+https://grafxkid.itch.io/at01
+Gemini "
+label_settings = SubResource("LabelSettings_ds1vb")
+
+[node name="Label" type="Label" parent="." unique_id=1033129760]
+texture_filter = 1
+layout_mode = 0
+offset_left = 56.0
+offset_top = 272.0
+offset_right = 522.0
+offset_bottom = 416.0
+text = "Desenvolvido por:
+Thaís Ávila Aguiar
+thaisaguiar019@gmail.com"
+label_settings = SubResource("LabelSettings_ia20i")
+
+[node name="TentarNovButton" type="TextureButton" parent="." unique_id=464180825]
+layout_mode = 0
+offset_left = 101.0
+offset_top = 482.0
+offset_right = 415.0
+offset_bottom = 589.0
+texture_normal = ExtResource("6_o57t2")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="MenuButton" type="TextureButton" parent="." unique_id=242514223]
+layout_mode = 0
+offset_left = 664.0
+offset_top = 473.0
+offset_right = 956.0
+offset_bottom = 594.0
+texture_normal = ExtResource("7_uq3qu")
+ignore_texture_size = true
+stretch_mode = 0

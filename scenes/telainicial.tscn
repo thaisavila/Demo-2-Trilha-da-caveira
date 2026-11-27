@@ -1,0 +1,142 @@
+[gd_scene format=3 uid="uid://dr8aokmgl1sk"]
+
+[ext_resource type="Texture2D" uid="uid://bl5pbfhue87w2" path="res://assets/_Complete_static_BG_(288 x 208).png" id="1_g74u4"]
+[ext_resource type="Script" uid="uid://456oayqy5b3p" path="res://scripts/telainicial.gd" id="1_lwprd"]
+[ext_resource type="Texture2D" uid="uid://2vr1hio4yk1w" path="res://assets/5 - Sky_color.png" id="2_v81ma"]
+[ext_resource type="Texture2D" uid="uid://djd5b253hnx7j" path="res://assets/3 - Cloud_cover_1.png" id="3_lwprd"]
+[ext_resource type="Texture2D" uid="uid://b65yjhoi0plso" path="res://assets/ButtonJogar.png" id="5_uiogy"]
+[ext_resource type="Texture2D" uid="uid://dearjmsj1bxee" path="res://assets/Trilha_da_caveira.png" id="6_4ts4y"]
+[ext_resource type="Texture2D" uid="uid://dynbxsv0hxyi5" path="res://assets/Tommy/Falling_Poses (32 x 32).png" id="7_a4t7k"]
+[ext_resource type="Texture2D" uid="uid://bhr05r8e3ttcl" path="res://assets/Tommy/Holding_Object_Falling (32 x 32).png" id="8_uiogy"]
+[ext_resource type="Texture2D" uid="uid://cdqec1ebson50" path="res://assets/Tommy/Hurt (32 x 32).png" id="9_dklyh"]
+[ext_resource type="Texture2D" uid="uid://cuu5twy47t5gl" path="res://assets/8 - Roach_Idle (32 x 32).png" id="10_u3vv6"]
+[ext_resource type="Texture2D" uid="uid://upk2tclg0bg1" path="res://assets/PedraCaveira.png" id="11_uiogy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_maqls"]
+atlas = ExtResource("7_a4t7k")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a81ad"]
+atlas = ExtResource("7_a4t7k")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4alh8"]
+atlas = ExtResource("8_uiogy")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1n5k6"]
+atlas = ExtResource("9_dklyh")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ds1vb"]
+animations = [{
+"frames": [{
+"duration": 5.0,
+"texture": SubResource("AtlasTexture_maqls")
+}, {
+"duration": 5.0,
+"texture": SubResource("AtlasTexture_a81ad")
+}, {
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_4alh8")
+}, {
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_1n5k6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o8btx"]
+atlas = ExtResource("10_u3vv6")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wu4gm"]
+atlas = ExtResource("10_u3vv6")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ia20i"]
+animations = [{
+"frames": [{
+"duration": 8.0,
+"texture": SubResource("AtlasTexture_o8btx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wu4gm")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Control" type="Control" unique_id=406754345]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lwprd")
+
+[node name="CompleteStaticBg(288X208)" type="Sprite2D" parent="." unique_id=1849478961]
+texture_filter = 1
+position = Vector2(290.5, 469.5)
+scale = Vector2(2.045139, 2.033654)
+texture = ExtResource("1_g74u4")
+
+[node name="CompleteStaticBg(288X208)2" type="Sprite2D" parent="." unique_id=566618163]
+position = Vector2(880.99994, 470.49997)
+scale = Vector2(2.0555553, 2.0336537)
+texture = ExtResource("1_g74u4")
+
+[node name="5SkyColor" type="Sprite2D" parent="." unique_id=906097656]
+position = Vector2(588, 144.5)
+scale = Vector2(4.1041665, 1.4086539)
+texture = ExtResource("2_v81ma")
+
+[node name="3CloudCover1" type="Sprite2D" parent="." unique_id=1391459496]
+position = Vector2(191, 154)
+texture = ExtResource("3_lwprd")
+
+[node name="3CloudCover2" type="Sprite2D" parent="." unique_id=1602495168]
+position = Vector2(979, 275)
+texture = ExtResource("3_lwprd")
+
+[node name="PlayButton" type="TextureButton" parent="." unique_id=166146615]
+texture_filter = 1
+layout_mode = 0
+offset_left = 457.0
+offset_top = 405.0
+offset_right = 720.0
+offset_bottom = 482.0
+texture_normal = ExtResource("5_uiogy")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TrilhaDaCaveira" type="Sprite2D" parent="." unique_id=805751091]
+texture_filter = 1
+position = Vector2(544, 195)
+texture = ExtResource("6_4ts4y")
+
+[node name="Player" type="AnimatedSprite2D" parent="." unique_id=197843225]
+texture_filter = 1
+position = Vector2(136, 507)
+scale = Vector2(7.46875, 7.375)
+sprite_frames = SubResource("SpriteFrames_ds1vb")
+autoplay = "default"
+frame_progress = 0.8063409
+
+[node name="Enemy" type="AnimatedSprite2D" parent="." unique_id=1101852264]
+texture_filter = 1
+position = Vector2(1042, 518)
+scale = Vector2(7.406248, 6.25)
+sprite_frames = SubResource("SpriteFrames_ia20i")
+autoplay = "default"
+frame_progress = 0.5619046
+flip_h = true
+
+[node name="PedraCaveira" type="Sprite2D" parent="." unique_id=1763533275]
+position = Vector2(577, 585.00006)
+scale = Vector2(0.43150684, 0.41961414)
+texture = ExtResource("11_uiogy")
