@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Trabalho-2-Tutu"
-run/main_scene="uid://yh3agihl5abh"
+run/main_scene="uid://dr8aokmgl1sk"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
 [display]
